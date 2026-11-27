@@ -1,0 +1,9 @@
+openai==3.57.0
+python-dotenv==1.2.4
+pandas==2.3.3
+numpy
+openpyxl
+streamlit==1.65.0
+plotly==7.1.0
+sentence-transformers==6.3.0
+chromadb==1.5.9

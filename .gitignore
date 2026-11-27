@@ -1,0 +1,34 @@
+#.venv/
+#.env
+#__pycache__/
+#.idea/
+#*.pyc
+
+
+# Python virtual environment
+.venv/
+
+# API keys and environment variables
+.env
+.env.*
+
+# Keep the example environment file
+!.env.example
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# IDE settings
+.idea/
+
+# Local backups and test databases
+Old_all_version/
+chroma_test_db/
+
+# Generated local vector database
+chroma_db/
+
+# OS files
+.DS_Store
+Thumbs.db
